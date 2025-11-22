@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project: Outbreak Survival</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://cdn.jsdelivr.net/npm/three@0.159.0/build/three.module.js",
+                "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.159.0/examples/jsm/"
+            }
+        }
+    </script>
+</head>
+<body>
+
+    <div id="damage-overlay"></div>
+    <div id="ui-layer">
+        <div class="hud-panel top-panel">
+            <div class="stat-box">WAVE: <span id="wave-display">1</span></div>
+            <div class="stat-box">ENEMIES: <span id="enemy-display">0</span></div>
+        </div>
+        <div id="crosshair"></div>
+        <div id="interact-prompt">PRESS E TO UNLOCK [500]</div>
+        <div id="weapon-display">WEAPON: M4 CARBINE</div>
+        <div class="hud-panel bottom-panel">
+            <div>
+                <div>INTEGRITY</div>
+                <div id="health-bar-container">
+                    <div id="health-fill"></div>
+                </div>
+            </div>
+            <div class="stat-box">SCORE: <span id="score-display">0</span></div>
+        </div>
+    </div>
+
+    <div id="menu-overlay">
+        <h1>FACILITY: Z</h1>
+        <p>WASD: Move | SHIFT: Sprint | C: Slide | 1/2/3: Switch | CLICK: Attack</p>
+        <button id="start-btn" type="button">INITIATE</button>
+    </div>
+
+    <script type="module" src="game.js"></script>
+</body>
+</html>

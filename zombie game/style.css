@@ -1,0 +1,155 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    font-family: 'Courier New', Courier, monospace;
+    background-color: #050505;
+    user-select: none;
+}
+
+#ui-layer {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* Crosshair */
+#crosshair {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 24px;
+    height: 24px;
+    transform: translate(-50%, -50%);
+    background: 
+        linear-gradient(#0f0, #0f0) center top/2px 8px no-repeat,
+        linear-gradient(#0f0, #0f0) center bottom/2px 8px no-repeat,
+        linear-gradient(#0f0, #0f0) left center/8px 2px no-repeat,
+        linear-gradient(#0f0, #0f0) right center/8px 2px no-repeat;
+}
+
+/* HUD */
+.hud-panel {
+    padding: 20px;
+    color: #0f0; 
+    text-shadow: 0 0 5px #0f0;
+    font-size: 24px;
+    font-weight: bold;
+    display: flex;
+    gap: 20px;
+}
+
+.top-panel {
+    justify-content: space-between;
+    background: linear-gradient(to bottom, rgba(0,20,0,0.8), transparent);
+}
+
+.bottom-panel {
+    justify-content: space-between;
+    align-items: flex-end;
+    background: linear-gradient(to top, rgba(0,20,0,0.8), transparent);
+}
+
+#health-bar-container {
+    width: 200px;
+    height: 20px;
+    background-color: #111;
+    border: 2px solid #0f0;
+    box-shadow: 0 0 5px #0f0;
+}
+
+#health-fill {
+    width: 100%;
+    height: 100%;
+    background-color: #0f0;
+    transition: width 0.2s, background-color 0.2s;
+}
+
+#weapon-display {
+    position: absolute;
+    bottom: 100px;
+    right: 20px;
+    text-align: right;
+    font-size: 18px;
+    color: #0f0;
+}
+
+/* Interaction Prompt */
+#interact-prompt {
+    position: absolute;
+    top: 60%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #ffff00;
+    font-size: 20px;
+    font-weight: bold;
+    text-shadow: 0 0 5px #000;
+    display: none;
+}
+
+/* Menus */
+#menu-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.9);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    pointer-events: all;
+    color: #0f0;
+    z-index: 10;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+h1 {
+    font-size: 60px;
+    color: #ff3333;
+    text-shadow: 0 0 10px #ff0000;
+    margin-bottom: 10px;
+    letter-spacing: 5px;
+}
+
+button {
+    background-color: #111;
+    color: #0f0;
+    border: 2px solid #0f0;
+    padding: 15px 40px;
+    font-size: 24px;
+    font-family: inherit;
+    cursor: pointer;
+    margin-top: 20px;
+    text-transform: uppercase;
+    box-shadow: 0 0 10px #0f0;
+    transition: all 0.2s;
+}
+button:hover {
+    background-color: #0f0;
+    color: #000;
+}
+
+#damage-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 0, 0, 0.3);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.1s;
+}
+
+.stat-box {
+    background: rgba(0,20,0,0.5);
+    padding: 10px;
+    border: 1px solid #0f0;
+}
